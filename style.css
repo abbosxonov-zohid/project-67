@@ -1,0 +1,26 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+}
+
+.container {
+  width: 300px;
+  margin: 50px auto;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+li {
+  list-style: none;
+  background: #1e293b;
+  padding: 8px;
+  margin-bottom: 5px;
+  border-radius: 6px;
+}
